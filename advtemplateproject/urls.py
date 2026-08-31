@@ -20,10 +20,10 @@ from testapp import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('home/',views.base_view),
     path('movie/',views.movie_view),
     path('sports/',views.sports_view),
     path('politics/',views.Politics_view),
 
-    path('',views.base_view)
 
 ]
