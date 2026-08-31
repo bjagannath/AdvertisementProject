@@ -5,7 +5,7 @@ from django.shortcuts import render
 def base_view(request):
     return render(request, 'testapp/base.html')
 
-def movie_view(request):
+def movies_view(request):
     return render(request, 'testapp/movie.html')
 
 def sports_view(request):

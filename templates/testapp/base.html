@@ -1,18 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
-    <link rel="stylesheet" href="..static/css/advt.css">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/advt.css' %}">
 </head>
 <body>
     <nav class="navbar">
-        <a class="navbar" href="#">Fake News</a>
+        <a class="navbar" href="/home/">Fake News</a>
         <div class="container">
             <ul class="navbar-nav">
-                <li><a class="navbar" href="#">Movies</a></li>
-                <li><a class="navbar" href="#"></a>Sports</li>
-                <li><a class="navbar" href="#"></a>Politics</li>
+                <li><a class="navbar" href="/movies/">Movies</a></li>
+                <li><a class="navbar" href="/sports/">Sports</a></li>
+                <li><a class="navbar" href="/politics/">Politics</a></li>
             </ul>
         </div>
     </nav>
